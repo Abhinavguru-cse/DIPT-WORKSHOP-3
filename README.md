@@ -53,9 +53,13 @@ plt.show()
 
 **Original Image**
 
+<img width="320" height="522" alt="image" src="https://github.com/user-attachments/assets/e1b1d1e0-99a5-428c-90a5-a199317766e6" />
 
 
 **Detected Edges**
+
+<img width="321" height="488" alt="image" src="https://github.com/user-attachments/assets/6ff2c2f5-886b-4c89-bfe0-ccbf5c35d079" />
+
 
 
 
